@@ -1,0 +1,32 @@
+{
+  "model_name": "Experiment B - RDD-YOLO (SimAM + GhostConv + Bilinear)",
+  "experiment": "rdd",
+  "run_name": "smoke_rdd",
+  "architecture": "models/architectures/yolo26-rdd.yaml",
+  "scale": "n",
+  "ultralytics_version": "8.4.174",
+  "dataset": "C:\\Users\\Lenovo\\Downloads\\RDD-YOLO-main\\RDD-YOLO-main\\dataset\\processed\\rdd2022_yolo\\data.yaml",
+  "imgsz": 640,
+  "epochs_requested": 1,
+  "results": {
+    "epochs_completed": 1,
+    "best_epoch_val": {
+      "epoch": 1,
+      "precision": 0.00033,
+      "recall": 0.018,
+      "f1": 0.0006481178396072013,
+      "mAP50": 1e-05,
+      "mAP50_95": 0.0
+    },
+    "last_epoch_val": {
+      "epoch": 1,
+      "precision": 0.00033,
+      "recall": 0.018,
+      "f1": 0.0006481178396072013,
+      "mAP50": 1e-05,
+      "mAP50_95": 0.0
+    }
+  },
+  "trained_on": "CPU",
+  "finished_utc": "2026-12-18T07:41:53.842498+00:00"
+}
