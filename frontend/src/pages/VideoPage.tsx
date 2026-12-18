@@ -1,6 +1,6 @@
 
 import { useEffect, useRef, useState } from 'react'
-import { Film, Route as RouteIcon, Upload, Activity, Clock3, Crosshair, MapPin, Play, ScanLine, Video, Gauge, Database, ChevronRight } from 'lucide-react'
+import { Film, Route as RouteIcon, Upload, Activity, Clock3, Crosshair, MapPin, ScanLine, Video, Gauge, Database, ChevronRight } from 'lucide-react'
 import { apiGet, apiSend, useApi } from '../lib/api'
 import { loadSettings } from '../lib/settings'
 import { STATIC } from '../lib/staticMode'

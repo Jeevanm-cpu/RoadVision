@@ -3,7 +3,6 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
   Activity,
-  Download,
   FileJson,
   FileSpreadsheet,
   MapPinned,

@@ -5,7 +5,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import {
   Activity, BarChart3, Brain, Camera, Database, FlaskConical,
   HardDrive, History, LayoutDashboard, Map, Menu, ScanSearch,
-  Settings, Video, X, ShieldCheck, Zap, Cpu, Radio,
+  Settings, Video, ShieldCheck, Zap, Cpu, Radio,
   Terminal, ChevronRight
 } from 'lucide-react'
 import { apiGet } from '../lib/api'

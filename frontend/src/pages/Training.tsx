@@ -4,7 +4,7 @@ import {
   Bar, BarChart, CartesianGrid, Legend, Line, LineChart,
   ResponsiveContainer, Tooltip, XAxis, YAxis,
 } from 'recharts'
-import { Activity, BrainCircuit, ChartNoAxesCombined, Clock3, Cpu, Database, FlaskConical, Gauge, Radio, Terminal } from 'lucide-react'
+import { Activity, BrainCircuit, ChartNoAxesCombined, Clock3, Cpu, Database , Gauge, Radio, Terminal } from 'lucide-react'
 import { apiGet, useApi } from '../lib/api'
 import { CLASS_CODES, CLASS_NAMES, intFmt, pct } from '../lib/format'
 import type { ExperimentDetail, ExperimentSummary } from '../lib/types'
@@ -14,7 +14,6 @@ import { Card, EmptyState, ErrorState, Notice, PageHeader, Spinner, cx } from '.
 const NEON = '#39FF14'
 const CYAN = '#00E5FF'
 const AMBER = '#FFB020'
-const RED = '#FF334F'
 const PURPLE = '#B58CFF'
 
 const axis = {

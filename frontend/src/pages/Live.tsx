@@ -6,7 +6,7 @@ import { loadSettings } from '../lib/settings'
 import { CLASS_COLORS, pct } from '../lib/format'
 import { useBrowserLocation } from '../lib/geolocation'
 import type { DetectionResult } from '../lib/types'
-import { ClassBadge, EmptyState, ErrorState, SeverityBadge } from '../components/ui'
+import { ClassBadge, ErrorState, SeverityBadge } from '../components/ui'
 
 /** Webcam detection: frames are captured in the browser and sent to the API (~1 request in flight at a time). */
 export default function Live() {

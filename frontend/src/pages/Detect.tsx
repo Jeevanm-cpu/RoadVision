@@ -3,12 +3,9 @@ import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
   Activity,
-  ArrowDownToLine,
   ArrowUpRight,
-  Camera,
   CheckCircle2,
   Crosshair,
-  Database,
   Download,
   FileImage,
   ImageUp,
@@ -22,10 +19,8 @@ import {
   ShieldCheck,
   Target,
   Terminal,
-  TriangleAlert,
   Upload,
   X,
-  Zap,
 } from 'lucide-react'
 
 import { apiSend } from '../lib/api'
@@ -47,7 +42,6 @@ import {
   ErrorState,
   SeverityBadge,
   SourceBadge,
-  Spinner,
 } from '../components/ui'
 
 const SUPPORTED = [
