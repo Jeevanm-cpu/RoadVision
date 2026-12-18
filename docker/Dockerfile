@@ -24,6 +24,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY rdd_yolo/ rdd_yolo/
 COPY backend/ backend/
 COPY models/architectures/ models/architectures/
+COPY models/weights/ models/weights/
 COPY --from=web /web/dist frontend/dist
 EXPOSE 8000
 CMD ["python", "-m", "uvicorn", "backend.app.main:app", "--host", "0.0.0.0", "--port", "8000"]

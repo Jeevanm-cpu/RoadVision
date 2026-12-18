@@ -6,6 +6,5 @@ dataset/raw
 dataset/processed
 outputs
 experiments
-models/weights
 .git
 *.docx
