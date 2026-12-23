@@ -156,7 +156,7 @@ export default function Layout() {
       {/* Repository link */}
       <div className="border-t border-[#1b3034] px-3 py-3">
         <a
-          href="https://github.com/ethical0101/RDD-YOLO"
+          href="https://github.com/Jeevanm-cpu/RoadVision"
           target="_blank"
           rel="noreferrer"
           className="group flex items-center gap-3 px-3 py-2 font-mono text-[10px] text-[#70827d] transition-colors hover:text-[#00e5ff]"
@@ -363,7 +363,7 @@ export default function Layout() {
                     For the Python backend, run the project locally.{' '}
                     <a
                       className="text-[#39ff14] underline underline-offset-4 hover:text-white"
-                      href="https://github.com/ethical0101/RDD-YOLO"
+                      href="https://github.com/Jeevanm-cpu/RoadVision"
                       target="_blank"
                       rel="noreferrer"
                     >
@@ -421,3 +421,4 @@ export default function Layout() {
     </div>
   )
 }
+
